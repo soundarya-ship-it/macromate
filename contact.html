@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact MacroMate</title>
+<meta name="description" content="Get in touch with the MacroMate team. Questions, feedback, or partnership enquiries welcome." />
+<link rel="canonical" href="https://www.macromate.app/contact.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2316a34a'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>M</text></svg>" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo">M</span> MacroMate</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links">
+      <a href="index.html#calculator">Calculator</a>
+      <a href="blog/index.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container narrow article">
+  <h1>Contact us</h1>
+  <p class="meta">We read every message and reply within a few business days.</p>
+
+  <p>Have a question about your results, spotted something that looks off, or want to discuss a partnership? We'd love to hear from you. Use the form below or email us directly.</p>
+
+  <div class="callout">
+    <strong>Email:</strong> hello@macromate.app<br />
+    <strong>Partnerships:</strong> partners@macromate.app
+  </div>
+
+  <form onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('sent').style.display='block';">
+    <div class="field"><label for="name">Your name</label><input type="text" id="name" required /></div>
+    <div class="field"><label for="email">Email address</label><input type="email" id="email" required /></div>
+    <div class="field"><label for="msg">Message</label><textarea id="msg" rows="5" style="width:100%;padding:12px 14px;font-size:1rem;font-family:inherit;border:1.5px solid var(--ink-300);border-radius:10px;" required></textarea></div>
+    <button type="submit" class="btn" style="width:auto">Send message &rarr;</button>
+  </form>
+  <p id="sent" style="display:none" class="callout">Thanks! Your message has been noted. <br /><em>Note: this is a demo form. To receive submissions, connect a form service like Formspree, Netlify Forms, or Google Forms (see the launch guide).</em></p>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border:0">
+      <span>&copy; 2026 MacroMate. All rights reserved.</span>
+      <span><a href="privacy-policy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="about.html">About</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/calculator.js"></script>
+</body>
+</html>

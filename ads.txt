@@ -1,0 +1,4 @@
+# MacroMate ads.txt
+# After your Google AdSense account is approved, replace pub-0000000000000000
+# with your own publisher ID (found in AdSense > Account > Settings).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
